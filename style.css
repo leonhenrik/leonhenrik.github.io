@@ -1,0 +1,9 @@
+body { margin: 8px; font-family: Verdana, Arial, sans-serif; }
+td, th { font-family: Verdana, Arial, sans-serif; font-size: 13px; }
+table.outer { border: 2px outset #FFFFFF; }
+td.sidebar { padding: 8px; border-right: 2px groove #808080; }
+td.content { padding: 12px; line-height: 1.4; }
+h1 { font-family: "Times New Roman", Times, serif; font-size: 26px; color: #000080; }
+h2 { font-family: "Times New Roman", Times, serif; font-size: 20px; color: #800000; border-bottom: 1px solid #808080; }
+h3 { font-family: "Times New Roman", Times, serif; font-size: 16px; color: #000080; }
+img { max-width: 100%; }
