@@ -4,6 +4,7 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Songs | Leon Thiel</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
 </head>
 <body bgcolor="#C0C0C0" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
 
@@ -27,10 +28,21 @@
 <p>I write and release german indie music under the name <b>theon</b> (Thiel Leon, abbreviated) Have been playing piano since I was a kid, guitar since Covid-19; writing songs and producing music since I knew that that was a thing.</p>
 <font face="Arial, Helvetica, sans-serif" size="3" color="#800000"><b>As a producer: for others</b></font>
 <p>I also produce for other artists, handling arrangement, recording, and mixing. I love collaboration on music as much as the solo work. Reach out if there is anything I can help with!</p>
-<p>
-<img src="images/music2.jpeg" alt="Leon performing live" height="160" border="2">
-<img src="images/music1.jpeg" alt="Leon with band" height="160" border="2">
-</p>
+<div class="music-gallery" role="region" aria-label="Music photo gallery">
+<div class="music-gallery__stage">
+<div class="music-gallery__slide">
+<img src="images/music2.jpeg" alt="Leon performing live">
+</div>
+<div class="music-gallery__slide" hidden>
+<img src="images/music1.jpeg" alt="Leon with band">
+</div>
+</div>
+<div class="music-gallery__controls">
+<button class="music-gallery__button" type="button" aria-label="Previous photo">&lt;</button>
+<span class="music-gallery__count" aria-live="polite">Photo 1 of 2</span>
+<button class="music-gallery__button" type="button" aria-label="Next photo">&gt;</button>
+</div>
+</div>
 <font face="Arial, Helvetica, sans-serif" size="4" color="#800000"><b>Releases</b></font>
 <table width="100%" border="1" cellspacing="0" cellpadding="4" bordercolor="#808080">
 <tr bgcolor="#000080"><th align="left"><font color="#FFFFFF">Title</font></th><th align="left"><font color="#FFFFFF">Project</font></th><th><font color="#FFFFFF">Year</font></th><th align="left"><font color="#FFFFFF">Genre</font></th></tr>
@@ -123,6 +135,75 @@ Copyright &copy; <script type="text/javascript">document.write(new Date().getFul
 <a href="impressum.html">Impressum</a>
 </font>
 </center>
+
+<script type="text/javascript">
+(function () {
+  var gallery = document.querySelector(".music-gallery");
+  if (!gallery) return;
+
+  var slides = Array.prototype.slice.call(gallery.querySelectorAll(".music-gallery__slide"));
+  var buttons = gallery.querySelectorAll(".music-gallery__button");
+  var count = gallery.querySelector(".music-gallery__count");
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var current = 0;
+  var timer = null;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach(function (slide, i) {
+      var active = i === current;
+      slide.hidden = !active;
+      slide.setAttribute("aria-hidden", String(!active));
+    });
+    count.textContent = "Photo " + (current + 1) + " of " + slides.length;
+  }
+
+  function stopRotation() {
+    if (timer !== null) {
+      window.clearInterval(timer);
+      timer = null;
+    }
+  }
+
+  function startRotation() {
+    stopRotation();
+    if (
+      slides.length < 2 ||
+      reducedMotion.matches ||
+      document.hidden ||
+      gallery.matches(":hover") ||
+      gallery.contains(document.activeElement)
+    ) return;
+
+    timer = window.setInterval(function () {
+      showSlide(current + 1);
+    }, 5000);
+  }
+
+  buttons[0].addEventListener("click", function () {
+    showSlide(current - 1);
+  });
+  buttons[1].addEventListener("click", function () {
+    showSlide(current + 1);
+  });
+  gallery.addEventListener("mouseenter", stopRotation);
+  gallery.addEventListener("mouseleave", startRotation);
+  gallery.addEventListener("focusin", stopRotation);
+  gallery.addEventListener("focusout", function (event) {
+    if (!gallery.contains(event.relatedTarget)) startRotation();
+  });
+  document.addEventListener("visibilitychange", startRotation);
+
+  if (reducedMotion.addEventListener) {
+    reducedMotion.addEventListener("change", startRotation);
+  } else {
+    reducedMotion.addListener(startRotation);
+  }
+
+  showSlide(0);
+  startRotation();
+})();
+</script>
 
 </body>
 </html>
