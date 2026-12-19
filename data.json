@@ -1,0 +1,618 @@
+{
+  "site": {
+    "name": "Leon Thiel",
+    "tagline": "Data Scientist | AI Researcher | Music Producer",
+    "footer": "Built with Microsoft Paint.",
+    "navigation": [
+      {
+        "title": "Home",
+        "href": "index.html"
+      },
+      {
+        "title": "CV",
+        "href": "cv.html"
+      },
+      {
+        "title": "Thoughts",
+        "href": "blog.html"
+      },
+      {
+        "title": "Projects",
+        "href": "portfolio.html"
+      },
+      {
+        "title": "Songs",
+        "href": "songs.html"
+      },
+      {
+        "title": "Links",
+        "href": "links.html"
+      }
+    ]
+  },
+  "pages": {
+    "board-games.html": {
+      "title": "Board Games",
+      "active": "",
+      "html": [
+        "<center><font face=\"Arial, Helvetica, sans-serif\" size=\"5\" color=\"#000080\"><b>Board Games</b></font><br><i>My collection highlights and personal ratings.</i></center>",
+        "<hr width=\"60%\">",
+        "<table width=\"100%\" border=\"1\" cellspacing=\"0\" cellpadding=\"6\" bordercolor=\"#808080\">",
+        "<tr valign=\"top\">",
+        "<td width=\"100\"><img src=\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22400%22%3E%3Crect fill=%22%238B5A8F%22 width=%22300%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2224%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-family=%22Arial%22%3EMein Lieber Scholli%3C/text%3E%3C/svg%3E\" alt=\"Mein Lieber Scholli!\" width=\"90\"></td>",
+        "<td><b>Mein Lieber Scholli!</b> - Rating: 10/10<br>",
+        "<i>Card Strategy, 3-8 players</i><br>",
+        "Reenact a student dorm semester. Encounter cockroaches, celebrate parties, and survive exams. The game is won by the last player who hasn't dropped out of the dorm.</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td width=\"100\"><img src=\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22400%22%3E%3Crect fill=%22%23D4394E%22 width=%22300%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2224%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-family=%22Arial%22%3EMurder%3C/text%3E%3C/svg%3E\" alt=\"Murder\" width=\"90\"></td>",
+        "<td><b>Murder</b> - Rating: 9/10<br>",
+        "<i>Mytery Game, 3-6 players</i><br>",
+        "Find the murderer at a dinner party via witnesses.</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td width=\"100\"><img src=\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22400%22%3E%3Crect fill=%22%234A7C59%22 width=%22300%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2224%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-family=%22Arial%22%3ECase Race%3C/text%3E%3C/svg%3E\" alt=\"Case Race\" width=\"90\"></td>",
+        "<td><b>Case Race</b> - Rating: 9/10<br>",
+        "<i>Mytersy Game, 3-6 players</i><br>",
+        "Find the murderer at a dinner party via witnesses.</td>",
+        "</tr>",
+        "</table>"
+      ]
+    },
+    "cv.html": {
+      "title": "CV",
+      "active": "CV",
+      "html": [
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"5\" color=\"#000080\"><b>Leon Thiel</b></font><br>",
+        "<b>Data Scientist | AI Researcher | Music Producer</b>",
+        "<p>Grad Student &amp; Researcher focussing on geopolitical applications and impliations of artificial intelligence. Reach out for discussion, collaboration or songwriting sessions!</p>",
+        "<p>",
+        "Location: Cambridge, United Kingdom<br>",
+        "E-mail: <a href=\"mailto:lht30@cam.ac.uk\">lht30@cam.ac.uk</a><br>",
+        "GitHub: <a href=\"https://github.com/leonhenrik\">@leonhenrik</a>",
+        "</p>",
+        "<hr width=\"100%\" size=\"1\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Work Experience</b></font>",
+        "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"4\">",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">09/2025 — 09/2026</font></td>",
+        "<td valign=\"top\"><b>Data Scientist | Crisis Response &amp; Humanitarian Aid</b><br>United Nations, Executive Office of the Secretary-General (EOSG)<br><i>New York City, USA</i><br>Developing AI-based tools for crisis anticipation and humanitarian decision support across UN agencies. Building analytics systems for member states and contributing to the Secretary-General’s data strategy. Supervising data interns and owning end-to-end development of analytical tools.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">09/2024 — 01/2025</font></td>",
+        "<td valign=\"top\"><b>NGO Work</b><br>German Federal Ministry for Economic Cooperation and Development (BMZ)<br><i>San José, Costa Rica</i><br>Developed export infrastructure enabling independent coffee export for local farmers.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">04/2024 — 09/2024</font></td>",
+        "<td valign=\"top\"><b>Data &amp; AI Intern</b><br>Microsoft<br><i>Munich, Germany</i><br>Developed and delivered AI proof-of-concepts for public sector and manufacturing clients. Worked on applied Responsible AI evaluation across deployment scenarios.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">10/2023 — 12/2023</font></td>",
+        "<td valign=\"top\"><b>Visiting Associate</b><br>Boston Consulting Group<br><i>Hamburg, Germany</i><br>Supported digital transformation of a global chemicals/energy client. Prepared 3 SteerCos and tracked software costs.<br><br></td>",
+        "</tr>",
+        "</table>",
+        "<hr width=\"100%\" size=\"1\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Research &amp; Teaching</b></font>",
+        "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"4\">",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">03/2026 — 06/2026</font></td>",
+        "<td valign=\"top\"><b>Research Assistant — AI Discourse Analyses</b><br>University of Oxford<br><i>Oxford, UK (Remote)</i><br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">01/2024 — 08/2025</font></td>",
+        "<td valign=\"top\"><b>Research Assistant — AI in Administration / Human-Centered Computing</b><br>Technical University of Munich<br><i>Munich, Germany</i><br>Research with Prof. Dr. Jana Diesner.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">10/2021 — 04/2022</font></td>",
+        "<td valign=\"top\"><b>Teaching Assistant — Operations Research / Informatics Pre-Course</b><br>Technical University of Munich<br><i>Munich, Germany</i><br>With Prof. Dr. Rainer Kolisch.<br><br></td>",
+        "</tr>",
+        "</table>",
+        "<hr width=\"100%\" size=\"1\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Education</b></font>",
+        "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"4\">",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">10/2026 — 07/2027</font></td>",
+        "<td valign=\"top\"><b>MPhil Human-Inspired Artificial Intelligence</b><br>University of Cambridge<br><i>Cambridge, UK</i><br>Neuroscience, Social Robotics &amp; Computational Social Science.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">10/2020 — 07/2024</font></td>",
+        "<td valign=\"top\"><b>B.Sc. Management and Computer Science</b><br>Technical University of Munich<br><i>Munich, Germany</i><br>Thesis: ML Prediction of Corporate Misconduct in Private Equity Assets.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">08/2022 — 12/2022</font></td>",
+        "<td valign=\"top\"><b>Exchange Student — Biology, Humanities &amp; Arts</b><br>The University of Hong Kong<br><i>Hong Kong</i><br>Interdisciplinary courses across biology, humanities, and the arts.<br><br></td>",
+        "</tr>",
+        "</table>",
+        "<hr width=\"100%\" size=\"1\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Civic Engagement</b></font>",
+        "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"4\">",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">02/2025 — Present</font></td>",
+        "<td valign=\"top\"><b>Co-Founder &amp; Head</b><br>PolitiQs e.V.<br><i>Strasslach, Germany</i><br>Building software to improve access to neutral, evidence-based political information. Currently 8 members from computer science, law, business, and politics.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">06/2019</font></td>",
+        "<td valign=\"top\"><b>Young Leadership Program</b><br>Bavarian Ministry for Culture and Education<br><i>Jerusalem, Israel</i><br>Seminar week at Yad Vashem Holocaust Memorial. Organisation of Holocaust Remembrance Workshops.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">08/2017 — 06/2018</font></td>",
+        "<td valign=\"top\"><b>Youth Ambassador</b><br>German Bundestag<br><i>Grand Forks, USA</i><br><br></td>",
+        "</tr>",
+        "</table>",
+        "<hr width=\"100%\" size=\"1\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Awards &amp; Scholarships</b></font>",
+        "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"4\">",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">06/2025 — 02/2026</font></td>",
+        "<td valign=\"top\"><b>Carlo-Schmid Fellowship</b><br>DAAD<br>Scholarship for working at International Organizations.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">05/2024 — 04/2026</font></td>",
+        "<td valign=\"top\"><b>Stiftung Bayerische Eliteakademie</b><br>Bayerische Eliteakademie<br>16-week fellowship on leadership and social impact.<br><br></td>",
+        "</tr>",
+        "<tr>",
+        "<td width=\"130\" valign=\"top\"><font face=\"Courier New, Courier, monospace\" size=\"2\">03/2021 — Present</font></td>",
+        "<td valign=\"top\"><b>Studienstiftung des Deutschen Volkes</b><br>German Academic Scholarship Foundation<br>Oldest and most selective scholarship in Germany.<br><br></td>",
+        "</tr>",
+        "</table>",
+        "<hr width=\"100%\" size=\"1\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Skills &amp; Interests</b></font>",
+        "<p>Python, pandas, PyTorch, Machine Learning, Data Science, JavaScript, TypeScript, React, R</p>"
+      ]
+    },
+    "impressum.html": {
+      "title": "Impressum",
+      "active": "",
+      "html": [
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"5\" color=\"#000080\"><b>Impressum</b></font>",
+        "<p><font face=\"Arial, Helvetica, sans-serif\" size=\"3\" color=\"#800000\"><b>Angaben gemäß § 5 DDG</b></font><br>",
+        "Leon Thiel<br>",
+        "Pheasant Dr<br>",
+        "Cambridge CB3 1AQ<br>",
+        "Vereinigtes Königreich</p>",
+        "<p><font face=\"Arial, Helvetica, sans-serif\" size=\"3\" color=\"#800000\"><b>Kontakt</b></font><br>",
+        "E-Mail: <a href=\"mailto:lht30@cam.ac.uk\">lht30@cam.ac.uk</a></p>"
+      ]
+    },
+    "index.html": {
+      "title": "Home",
+      "active": "Home",
+      "html": [
+        "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"8\">",
+        "<tr>",
+        "<td width=\"200\" valign=\"top\" align=\"center\">",
+        "<img src=\"images/leon.png\" alt=\"Leon Thiel\" width=\"180\" border=\"2\"><br>",
+        "<font size=\"2\"><i>Cambridge, UK</i></font>",
+        "</td>",
+        "<td valign=\"top\">",
+        "Hello, I'm<br>",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"6\" color=\"#000080\"><b>Leon Thiel</b></font> <img src=\"images/notes.png\" alt=\"\" width=\"180\" height=\"135\" align=\"middle\"><br>",
+        "<br>",
+        "<b>data scientist, ai researcher, musician, producer</b>",
+        "<p>Grad Student &amp; Researcher focussing on geopolitical applications and impliations of artificial intelligence. Reach out for discussion, collaboration or songwriting sessions!</p>",
+        "<ul>",
+        "<li><a href=\"portfolio.html\">View Work</a></li>",
+        "<li><a href=\"cv.html\">Read CV</a></li>",
+        "</ul>",
+        "</td>",
+        "</tr>",
+        "</table>"
+      ]
+    },
+    "initiatives.html": {
+      "title": "Initiatives",
+      "active": "",
+      "html": [
+        "<center><font face=\"Arial, Helvetica, sans-serif\" size=\"5\" color=\"#000080\"><b>Research</b></font><br><i>Publications, papers, and findings from my research work.</i></center>",
+        "<hr width=\"60%\">",
+        "<p>",
+        "<b>Private Equity Misconduct Prediction: Machine Learning Approaches to Corporate Risk</b><br>",
+        "Leon Thiel (2024)<br>",
+        "<i>TU Munich Bachelor Thesis</i><br>",
+        "Thesis exploring machine learning methods for predicting corporate misconduct in private equity assets. Developed models combining financial data with ESG indicators for risk assessment.<br>",
+        "<font size=\"2\">Tags: Machine Learning, Corporate Governance, Risk Analysis</font>",
+        "</p>"
+      ]
+    },
+    "links.html": {
+      "title": "Links",
+      "active": "Links",
+      "html": [
+        "<center><font face=\"Arial, Helvetica, sans-serif\" size=\"5\" color=\"#000080\"><b>Links</b></font><br><i>Other locations on the internet where I am (somewhat / More or less) active!</i></center>",
+        "<hr width=\"60%\">",
+        "<ul>",
+        "<li><b><a href=\"https://github.com/leonhenrik\">GitHub</a></b> - Code, projects &amp; contributions<br><br></li>",
+        "<li><b><a href=\"https://open.spotify.com/user/leonthiel\">Spotify</a></b> - Music &amp; releases (a lot there)<br><br></li>",
+        "<li><b><a href=\"https://linkedin.com/in/leonhenrikthiel\">LinkedIn</a></b> - For serious stuff<br><br></li>",
+        "<li><b><a href=\"https://scholar.google.com/citations?user=DPKfxZ4AAAAJ\">Google Scholar</a></b> - Academic publications (not a lot there lol)<br><br></li>",
+        "</ul>"
+      ]
+    },
+    "songs.html": {
+      "title": "Songs",
+      "active": "Songs",
+      "html": [
+        "<center><font face=\"Arial, Helvetica, sans-serif\" size=\"5\" color=\"#000080\"><b>Indie artist.<br>Producer.</b></font></center>",
+        "<hr width=\"60%\">",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"3\" color=\"#800000\"><b>As an artist: theon</b></font>",
+        "<p>I write and release german indie music under the name <b>theon</b> (Thiel Leon, abbreviated) Have been playing piano since I was a kid, guitar since Covid-19; writing songs and producing music since I knew that that was a thing.</p>",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"3\" color=\"#800000\"><b>As a producer: for others</b></font>",
+        "<p>I also produce for other artists, handling arrangement, recording, and mixing. I love collaboration on music as much as the solo work. Reach out if there is anything I can help with!</p>",
+        "<div class=\"music-gallery\" role=\"region\" aria-label=\"Music photo gallery\">",
+        "<div class=\"music-gallery__stage\">",
+        "<div class=\"music-gallery__slide\">",
+        "<img src=\"images/music2.jpeg\" alt=\"Leon performing live\">",
+        "</div>",
+        "<div class=\"music-gallery__slide\" hidden>",
+        "<img src=\"images/music1.jpeg\" alt=\"Leon with band\">",
+        "</div>",
+        "</div>",
+        "<div class=\"music-gallery__controls\">",
+        "<button class=\"music-gallery__button\" type=\"button\" aria-label=\"Previous photo\">&lt;</button>",
+        "<span class=\"music-gallery__count\" aria-live=\"polite\">Photo 1 of 2</span>",
+        "<button class=\"music-gallery__button\" type=\"button\" aria-label=\"Next photo\">&gt;</button>",
+        "</div>",
+        "</div>",
+        "<font face=\"Arial, Helvetica, sans-serif\" size=\"4\" color=\"#800000\"><b>Releases</b></font>",
+        "<table width=\"100%\" border=\"1\" cellspacing=\"0\" cellpadding=\"4\" bordercolor=\"#808080\">",
+        "<tr bgcolor=\"#000080\"><th align=\"left\"><font color=\"#FFFFFF\">Title</font></th><th align=\"left\"><font color=\"#FFFFFF\">Project</font></th><th><font color=\"#FFFFFF\">Year</font></th><th align=\"left\"><font color=\"#FFFFFF\">Genre</font></th></tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Lieber Nicht</b><br><font size=\"2\">An indie song about the dilemma between leaving and staying.</font></td>",
+        "<td>Theon</td>",
+        "<td align=\"center\">2026</td>",
+        "<td>Indie Rap</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Warum kannst du das?</b><br><font size=\"2\">Song about the feeling of not being able to do everything you want.</font></td>",
+        "<td>Theon ft. Jonny</td>",
+        "<td align=\"center\">2025</td>",
+        "<td>Indie Electronic</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>okPasst</b><br><font size=\"2\">Song about carefreeness, spontaneity, and summer in munich (but with the thought in mind, that summer may end soon).</font></td>",
+        "<td>Theon ft. Jonny &amp; mio</td>",
+        "<td align=\"center\">2025</td>",
+        "<td>Summer Anthem</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Gefallen</b><br><font size=\"2\">Rap song about the fear of falling (for someone).</font></td>",
+        "<td>Theon ft. Jonny</td>",
+        "<td align=\"center\">2025</td>",
+        "<td>Indie</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Alles Im Griff</b><br><font size=\"2\">Song about the feeling of not being sure anymore, whether one is having everything under control, and the futile try to keep the facade.</font></td>",
+        "<td>Theon</td>",
+        "<td align=\"center\">2024</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Prokrastiniert</b><br><font size=\"2\">Indie Rock about postponing the important things in life, and thereby missing the best moments (maybe?)</font></td>",
+        "<td>Theon</td>",
+        "<td align=\"center\">2024</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>BLUB (Bitte Lass Uns...)</b><br><font size=\"2\">Not really sure how to describe this one.</font></td>",
+        "<td>Medimeisterschaften München</td>",
+        "<td align=\"center\">2024</td>",
+        "<td>Medisong</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Fühls Nicht Mehr</b><br><font size=\"2\">Song about the fear of losing the ability to feel something meaningful, due to today's overexposure.</font></td>",
+        "<td>Theon ft. Jonny</td>",
+        "<td align=\"center\">2024</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Ryan Air</b><br><font size=\"2\">Song about cheap flights and good beer.</font></td>",
+        "<td>Giovanni Gusto ft. Theon</td>",
+        "<td align=\"center\">2023</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Vino Am Lago</b><br><font size=\"2\">Song about lakes and wine in italy.</font></td>",
+        "<td>Giovanni Gusto ft. Joy, Lil Theon</td>",
+        "<td align=\"center\">2023</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Edgar (Uncut Version)</b><br><font size=\"2\">Song about very bad haircuts.</font></td>",
+        "<td>Giovanni Gusto ft. Lil Theon, Dr. Edgar</td>",
+        "<td align=\"center\">2024</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Winterschlaf</b><br><font size=\"2\">Christmas song about the desire to hibernate through the cold season.</font></td>",
+        "<td>Giovanni Gusto ft. Lil Theon</td>",
+        "<td align=\"center\">2023</td>",
+        "<td>Christmas Pop</td>",
+        "</tr>",
+        "<tr valign=\"top\">",
+        "<td><b>Shots Und Bier</b><br><font size=\"2\">Student dorm anthem about cheap beer, cash, and late night shots.</font></td>",
+        "<td>Giovanni Gusto ft. Lil Theon</td>",
+        "<td align=\"center\">2022</td>",
+        "<td>Indie Pop</td>",
+        "</tr>",
+        "</table>"
+      ]
+    }
+  },
+  "blog": {
+    "intro": "Unstructured notes on anything I deem noteworthy to ramble about. All positions are my own, and no AI is ever used for writing this.",
+    "posts": [
+      {
+        "slug": "ai-would-defeat-us",
+        "date": "October 18, 2026",
+        "readingTime": "2 min read",
+        "title": "AI would Defeat All Of Us Combined (if we were still around at that point)",
+        "subtitle": "Brief thoughts to “AI Could Defeat All Of Us Combined” by Holden Karnofsky",
+        "tags": [
+          "ai",
+          "existence",
+          "risk"
+        ],
+        "image": {
+          "src": "images/ai.png",
+          "alt": "Illustration of a robot"
+        },
+        "responseHtml": "<a href=\"https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/\">AI Could Defeat All Of Us Combined</a>",
+        "paragraphs": [
+          "<p>I would argue that detrimental effects of AI may arrive well before any rogue, malicious AI. Karnofsky points out, “Human civilization  is pretty powerful and seems pretty robust”; As someone who was influenced by Golding’s “Lord of the Flies” at a (probably too) young age, I am more inclined to believe that the veneer of civilization is very thin. Whether AI could defeat all of us is therefore of secondary importance to me; I fear societal collapse before.</p>",
+          "<p>Societal structure is built on the fact that no individual holds exhaustive skills or knowledge. Co-dependence forces cooperation, and cooperation produced democracy, labor unions, and, at least conceptually, mitigated the risk of a permanent underclass (&quot;The Turing Trap&quot;, Erik Brynjolfsson). As Karnofsky describes it, AI will be seen as a population of cheaper, highly skilled individuals accessing the internet from another planet – How fast would we transfer our resources, jobs, etc.? When skill and intelligence become procurable commodities, and increased computing capabilities and collective cognitive offloading concentrate them in the hands of a few, human cooperation breaks. </p>",
+          "<p>Enter a vicious cycle in which people with diminished bargaining power and societal roles further dissociate from societal structures. With a lower stake in the remaining institutions and economic systems, the resulting loss of shared belief might trigger rogue human agents before any rogue AI. If AI excels in a critical mass of domains, the existential question of our purpose will inevitably catalyze such societal erosion.</p>",
+          "<p>Lastly, we are heading into an epistemic crisis about trust, information and ownership. Recently, the video-call agent “Griffin” almost passed the Turing Test; traditional methods of human verification are no longer viable. New models can reverse-engineer software from binaries, eroding the long standing concept of “security by obscurity” and risking unprecedented waves of breaches and insolvencies in the tech sector.</p>",
+          "<p>Karnofsky treats those points as secondary concerns. I, however, am particularly concerned about the dangers of AI that arise while we cannot solve the coordination problem (which I would expect to become easier when a common enemy, a rogue AI is trying to take down society). Until then, the danger of defecting AI firms or countries makes rushed development and implementation individually rational strategy, leading to a suboptimal equilibrium in this Prisoner’s Dilemma, although a coordinated slowdown would be desirable.</p>",
+          "<p>But yes, Karnofsky has a point: maybe AI will go rogue afterward; We won't know.\n</p>"
+        ]
+      },
+      {
+        "slug": "the-ballon-dor-fallacy",
+        "date": "September 18, 2026",
+        "readingTime": "4 min read",
+        "title": "The Ballon D'Or Fallacy",
+        "subtitle": "Evaluating on Achievement vs. Skill, and its issue for educational equality",
+        "tags": [
+          "society",
+          "career",
+          "applications"
+        ],
+        "image": {
+          "src": "images/ballondor.png",
+          "alt": "Illustration of the Ballon d'Or trophy"
+        },
+        "responseHtml": "",
+        "paragraphs": [
+          "<p>As a semi-chronically online person, everyone is bound to stumble upon a significant part of the online &amp; offline discourse about who is the &quot;GOAT&quot; (acronym for &quot;Greatest Of All Time&quot;) Football player. A large part of the discourse participants tend to agree that the final debate boils down to two candidates, namely Cristiano Ronaldo (Now at Al Nassr, I think), and Lionel Messi (Inter Miami). There are several arguments in favor of each one of them: Messi is a better playmaker, Ronaldo has scored more spectacular goals, and represents more of an intense work ethic within the sport – (and so on, I’m not to well-versed on any technical details). However, one reoccurring argument has always bugged me, and I think this fallacy is central to self-perpetuating inequality of opportunity in education and careers.\nThe Ballon D’Or, awarded by France Football and a jury of experts and football players annually, is presented to the best footballer (whatever that may mean) within any given year. The best players in history have won a couple, while Ronaldo and Messi represent an anomaly here: Ronaldo has won five Ballon d’Ors, and Messi has a staggering eight Ballon d’Ors to his name. Yes, that is an incredible achievement.\nHowever, this is where the problem comes into play. Comparing two candidates (in this case, Ronaldo and Messi) on the basis of something they have been awarded for their skill, instead of comparing them based on their skills, introduces infinite confounding variables. Mood of the Jury, composition of the Jury, maybe even favours between clubs and players, and the the ever-so-annoying principle of “The Winner Takes it all”, where a close second is awarded the same as the last placed person, therefore making statistical comparisons meaningless. </p>",
+          "<p>If you’re following this far, that then to me means, that the argument “Messi is the better player, as he has more Ballon d’Ors, is a completely meaningless statement, as the basis of measurement for this award (his actual footballing skill) is also known and visible to declarant, who could make a more meaningful statement by comparing her or his perception of the actual footballing talent put into play.\nOkay, enough rambling about football; I think the bridge to career capital or educational attainment is clear. Too often, people are evaluated based on achievements, not on undiluted skill. If a selection committee has access to the underlying evidence of merit, relying heavily on previous selection outcomes creates a feedback loop in which past recognition becomes evidence for future skill – meaning, the same performance is evaluated twice (or perpetually and recursively, causing weird upward cycles).</p>",
+          "<p>If a person holds e.g. a scholarship, they are seen way more favorably for another scholarship application, which – yes, of course the selection of another Jury can be seen as a stamp of approval – however, as the data or performance that this decision is based on informations accessible to the current decision body, in form of grades, social commitment etc. making an own judgement, without letting prior awards dilute the view, would be the way towards reducing inequality in the process. </p>",
+          "<p>Across fellowships, scholarships, and extracurricular programs, this feedback loop causes young people to start to get “passed around”, basically in a circle, bumping into the same people, as a grand number of admission committees like prior “stamps of approval”. Of course, those awards often do hold meaning – there is no denying that.\nHowever, for students, realizing that in this attention economy, signals like that may be the path to further reward, this can lead to misaligned incentives, as taking time to properly work on a project, and do the “invisible work” is rewarded less proportionally than striving for signals and has a lower perceived return on time investment (Goodhart's Law). Having gone through some fellowships like that and feeling those misaligned incentives myself, I am concerned about the long-term effects of this A) for individual motivation, and time spent on meaningful work vs. working on attaining external reward and recognition. B) In the grand scheme of things, I see a big issue in the diminishing returns caused by repeated investments into a small subset of the student population, instead of dispersing chances more broadly, and too much time spent on signal-chasing instead of contributions to economy and society.</p>",
+          "<p>After all, while awards surely feel cool, in the end, there is so much noise (compared to signal). It’s very worth it to look beyond and to not further give a rise to credential-chasing-game as it is overly apparent in the US.\n</p>"
+        ]
+      }
+    ]
+  },
+  "portfolio": {
+    "intro": "Coding projects, analyses and other things I've built.",
+    "projects": [
+      {
+        "slug": "graph-wars",
+        "title": "Graph Wars",
+        "subtitle": "Local multiplayer game for learning functions",
+        "tags": [
+          "TypeScript",
+          "CSS",
+          "React",
+          "Vite"
+        ],
+        "year": "2026",
+        "listingHtml": [
+          "An educational multiplayer game where players build functions and compete locally.<br>",
+          "<a href=\"https://graphwars-nine.vercel.app/\">Visit Site</a>"
+        ],
+        "image": {
+          "src": "images/graphwars.png",
+          "alt": "Graph Wars"
+        },
+        "html": [
+          "<p><img src=\"images/graphwars.png\" alt=\"Graph Wars\" width=\"400\" border=\"2\"></p>",
+          "<p>Graph Wars is a locally playable multiplayer educational game about building functions. Play together on one device and learn function-building through competition.</p>",
+          "<ul>",
+          "<li><a href=\"https://graphwars-nine.vercel.app/\">Live Demo</a></li>",
+          "",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "citegeist",
+        "title": "Citegeist",
+        "subtitle": "A versatile toolkit for producing research efficiently",
+        "tags": [
+          "Research",
+          "LaTeX",
+          "Zotero",
+          "Jupyter"
+        ],
+        "year": "2026",
+        "listingHtml": [
+          "A research writing workflow with full LaTeX, Zotero, and Jupyter integration."
+        ],
+        "image": {
+          "src": "images/citegeist.png",
+          "alt": "Citegeist"
+        },
+        "html": [
+          "<p><img src=\"images/citegeist.png\" alt=\"Citegeist\" width=\"400\" border=\"2\"></p>",
+          "<p>Citegeist is a GitHub project for producing papers efficiently. It brings together a full LaTeX writing workflow with Zotero reference management and Jupyter notebooks.</p>",
+          "<ul>",
+          "",
+          "<li><a href=\"https://github.com/leonhenrik/citegeist\">Source Code</a></li>",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "crisis-data-compass",
+        "title": "Crisis Data Compass",
+        "subtitle": "United Nations data platform for crisis analysis",
+        "tags": [
+          "Python",
+          "d3.js",
+          "Next.js",
+          "PostGres",
+          "SQL"
+        ],
+        "year": "2025",
+        "listingHtml": [
+          "An interactive analysis tool for exploring the worldwide landscape of crisis data funding.<br>",
+          "<a href=\"https://compass.crafd.io\">Visit Site</a>"
+        ],
+        "image": {
+          "src": "images/crisis-data-compass.png",
+          "alt": "Crisis Data Compass"
+        },
+        "html": [
+          "<p><img src=\"images/crisis-data-compass.png\" alt=\"Crisis Data Compass\" width=\"400\" border=\"2\"></p>",
+          "<p>Built a comprehensive platform for analyzing how media frames public discourse. The system processes thousands of articles, extracts legitimation and delegitimation strategies, maps actor networks, and visualizes discourse patterns through an interactive web interface.</p>",
+          "<p>The pipeline uses Python for NLP processing, Neo4j for graph storage, and a Next.js frontend with GraphQL for real-time exploration of discourse networks.</p>",
+          "<ul>",
+          "<li><a href=\"https://compass.crafd.io\">Live Demo</a></li>",
+          "",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "politiqs-website",
+        "title": "PolitIQS Website",
+        "subtitle": "Website for a civic tech initiative",
+        "tags": [
+          "React",
+          "Node.js",
+          "MongoDB",
+          "Express"
+        ],
+        "year": "2024",
+        "listingHtml": [
+          "Website for a civic tech initiative providing neutral, evidence-based political information via data aggregation and APIs."
+        ],
+        "image": {
+          "src": "images/politiqs-website.png",
+          "alt": "PolitIQS Website"
+        },
+        "html": [
+          "<p><img src=\"images/politiqs-website.png\" alt=\"PolitIQS Website\" width=\"400\" border=\"2\"></p>",
+          "<p>Designed and developed a responsive platform for political engagement. Users can explore policy positions, track legislative progress, and participate in discussions.</p>",
+          "<p>The application integrates with various data sources to provide up-to-date information on political developments.</p>",
+          "<ul>",
+          "",
+          "",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "un-logos",
+        "title": "UN Logos",
+        "subtitle": "Open Source Data Set and API of UN Logos",
+        "tags": [
+          "React",
+          "Three.js",
+          "Web Audio API",
+          "Firebase"
+        ],
+        "year": "2023",
+        "listingHtml": [
+          "An open source data set and API of United Nations logos, emblems, and symbols for use in research and applications."
+        ],
+        "image": {
+          "src": "images/un-logos.png",
+          "alt": "UN Logos"
+        },
+        "html": [
+          "<p><img src=\"images/un-logos.png\" alt=\"UN Logos\" width=\"400\" border=\"2\"></p>",
+          "<p>Created a comprehensive dataset of United Nations logos, emblems, and symbols. The project involved collecting, categorizing, and annotating thousands of images from various UN agencies and missions.</p>",
+          "<p>The dataset is accessible through a RESTful API, allowing researchers and developers to easily integrate UN logos into their projects while ensuring proper attribution and usage guidelines.</p>",
+          "<ul>",
+          "",
+          "",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "applaya",
+        "title": "Applaya",
+        "subtitle": "Open Source Application Organizer for Students",
+        "tags": [
+          "React",
+          "PWA",
+          "IndexedDB",
+          "Service Workers"
+        ],
+        "year": "2023",
+        "listingHtml": [
+          "An open source application organizer for students, designed to streamline application processes end-to-end."
+        ],
+        "image": null,
+        "html": [
+          "",
+          "<p>Developed an open source application organizer to help students manage their university and internship applications. The tool provides a centralized dashboard for tracking application deadlines, storing documents, and organizing contacts.</p>",
+          "<p>Built with React for the frontend and Firebase for the backend, Applaya offers a user-friendly interface and real-time synchronization across devices. The project is freely available on GitHub for students worldwide.</p>",
+          "<ul>",
+          "",
+          "",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "whatswrapped",
+        "title": "WhatsWrapped",
+        "subtitle": "Open Source Chat Review.",
+        "tags": [
+          "React",
+          "PWA",
+          "IndexedDB",
+          "Service Workers"
+        ],
+        "year": "2023",
+        "listingHtml": [
+          "An open source application to review your WhatsApp chats and analyze your communication patterns."
+        ],
+        "image": null,
+        "html": [
+          "",
+          "<p>Created an open source application that allows users to review their WhatsApp chat history and analyze communication patterns. The tool provides insights into messaging frequency, sentiment analysis, and network visualization of contacts.</p>",
+          "<p>Built with React for the frontend and Firebase for the backend, WhatsWrapped offers a user-friendly interface for exploring chat data while ensuring privacy and security. The project is freely available on GitHub for anyone interested in analyzing their WhatsApp communication.</p>",
+          "<ul>",
+          "",
+          "",
+          "</ul>"
+        ]
+      },
+      {
+        "slug": "ecosystem-mapping",
+        "title": "Ecosystem Mapping",
+        "subtitle": "Open Source Ecosystem Visualization.",
+        "tags": [
+          "React",
+          "PWA",
+          "IndexedDB",
+          "Service Workers"
+        ],
+        "year": "2026",
+        "listingHtml": [
+          "An open source application to visualize and analyze complex ecosystems."
+        ],
+        "image": {
+          "src": "images/ecosystem-mapping.png",
+          "alt": "Ecosystem Mapping"
+        },
+        "html": [
+          "<p><img src=\"images/ecosystem-mapping.png\" alt=\"Ecosystem Mapping\" width=\"400\" border=\"2\"></p>",
+          "<p>Created an open source application that allows users to visualize and analyze the CRAF'd ecosystems. The tool provides insights into relationships, interactions, and dynamics within various.</p>",
+          "<ul>",
+          "",
+          "",
+          "</ul>"
+        ]
+      }
+    ]
+  }
+}
