@@ -32,7 +32,7 @@
   function blogPost(post) {
     var response = post.responseHtml ? "<p>In response to: " + post.responseHtml + "</p>\n" : "";
     var image = post.image ? '<img src="' + escapeHtml(post.image.src) + '" alt="' +
-      escapeHtml(post.image.alt) + '" width="220" align="right" hspace="10" vspace="6" border="2">\n' : "";
+      escapeHtml(post.image.alt) + '" width="220" align="right" hspace="10" vspace="6">\n' : "";
     return '<a href="blog.html">&lt;&lt; Back to Blog</a>\n<br><br>\n' +
       '<font face="Courier New, Courier, monospace" size="2">' + escapeHtml(post.date) +
       " - " + escapeHtml(post.readingTime) + '</font><br>\n' +
@@ -47,7 +47,7 @@
       var url = escapeHtml(itemUrl(project, "project.html"));
       var image = project.image ?
         '<a href="' + url + '"><img src="' + escapeHtml(project.image.src) + '" alt="' +
-          escapeHtml(project.image.alt) + '" width="130" border="1"></a>' :
+          escapeHtml(project.image.alt) + '" width="130"></a>' :
         '<font size="2"><i>(no screenshot)</i></font>';
       return '<tr>\n<td width="140" valign="top" align="center">' + image +
         '</td>\n<td valign="top">\n<b><a href="' + url + '">' + escapeHtml(project.title) +

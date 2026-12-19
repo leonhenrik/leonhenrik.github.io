@@ -181,7 +181,7 @@
         "<table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"8\">",
         "<tr>",
         "<td width=\"200\" valign=\"top\" align=\"center\">",
-        "<img src=\"images/leon.png\" alt=\"Leon Thiel\" width=\"180\" border=\"2\"><br>",
+        "<img src=\"images/leon.png\" alt=\"Leon Thiel\" width=\"180\"><br>",
         "<font size=\"2\"><i>Cambridge, UK</i></font>",
         "</td>",
         "<td valign=\"top\">",
@@ -415,7 +415,7 @@
           "alt": "Graph Wars"
         },
         "html": [
-          "<p><img src=\"images/graphwars.png\" alt=\"Graph Wars\" width=\"400\" border=\"2\"></p>",
+          "<p><img src=\"images/graphwars.png\" alt=\"Graph Wars\" width=\"400\"></p>",
           "<p>Graph Wars is a locally playable multiplayer educational game about building functions. Play together on one device and learn function-building through competition.</p>",
           "<ul>",
           "<li><a href=\"https://graphwars-nine.vercel.app/\">Live Demo</a></li>",
@@ -442,7 +442,7 @@
           "alt": "Citegeist"
         },
         "html": [
-          "<p><img src=\"images/citegeist.png\" alt=\"Citegeist\" width=\"400\" border=\"2\"></p>",
+          "<p><img src=\"images/citegeist.png\" alt=\"Citegeist\" width=\"400\"></p>",
           "<p>Citegeist is a GitHub project for producing papers efficiently. It brings together a full LaTeX writing workflow with Zotero reference management and Jupyter notebooks.</p>",
           "<ul>",
           "",
@@ -471,7 +471,7 @@
           "alt": "Crisis Data Compass"
         },
         "html": [
-          "<p><img src=\"images/crisis-data-compass.png\" alt=\"Crisis Data Compass\" width=\"400\" border=\"2\"></p>",
+          "<p><img src=\"images/crisis-data-compass.png\" alt=\"Crisis Data Compass\" width=\"400\"></p>",
           "<p>Built a comprehensive platform for analyzing how media frames public discourse. The system processes thousands of articles, extracts legitimation and delegitimation strategies, maps actor networks, and visualizes discourse patterns through an interactive web interface.</p>",
           "<p>The pipeline uses Python for NLP processing, Neo4j for graph storage, and a Next.js frontend with GraphQL for real-time exploration of discourse networks.</p>",
           "<ul>",
@@ -499,7 +499,7 @@
           "alt": "PolitIQS Website"
         },
         "html": [
-          "<p><img src=\"images/politiqs-website.png\" alt=\"PolitIQS Website\" width=\"400\" border=\"2\"></p>",
+          "<p><img src=\"images/politiqs-website.png\" alt=\"PolitIQS Website\" width=\"400\"></p>",
           "<p>Designed and developed a responsive platform for political engagement. Users can explore policy positions, track legislative progress, and participate in discussions.</p>",
           "<p>The application integrates with various data sources to provide up-to-date information on political developments.</p>",
           "<ul>",
@@ -527,7 +527,7 @@
           "alt": "UN Logos"
         },
         "html": [
-          "<p><img src=\"images/un-logos.png\" alt=\"UN Logos\" width=\"400\" border=\"2\"></p>",
+          "<p><img src=\"images/un-logos.png\" alt=\"UN Logos\" width=\"400\"></p>",
           "<p>Created a comprehensive dataset of United Nations logos, emblems, and symbols. The project involved collecting, categorizing, and annotating thousands of images from various UN agencies and missions.</p>",
           "<p>The dataset is accessible through a RESTful API, allowing researchers and developers to easily integrate UN logos into their projects while ensuring proper attribution and usage guidelines.</p>",
           "<ul>",
@@ -605,7 +605,7 @@
           "alt": "Ecosystem Mapping"
         },
         "html": [
-          "<p><img src=\"images/ecosystem-mapping.png\" alt=\"Ecosystem Mapping\" width=\"400\" border=\"2\"></p>",
+          "<p><img src=\"images/ecosystem-mapping.png\" alt=\"Ecosystem Mapping\" width=\"400\"></p>",
           "<p>Created an open source application that allows users to visualize and analyze the CRAF'd ecosystems. The tool provides insights into relationships, interactions, and dynamics within various.</p>",
           "<ul>",
           "",
