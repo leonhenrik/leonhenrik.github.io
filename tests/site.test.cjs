@@ -16,7 +16,9 @@ async function render(url, data, statusCode = 200) {
   const document = {
     body: { innerHTML: "", prepend() {} },
     getElementById() { return status; },
-    querySelector() { return null; }
+    querySelector(selector) {
+      return selector === ".surprise-button" ? { addEventListener() {} } : null;
+    }
   };
   const errors = [];
   const context = {
@@ -88,4 +90,19 @@ test("missing entries and failed data requests show an error", async () => {
   assert.equal(failed.status.attributes.role, "alert");
   assert.match(failed.status.textContent, /could not be loaded/);
   assert.equal(failed.errors.length, 1);
+});
+
+test("songs table does not include a genre column", async () => {
+  const songs = await render("/songs.html", originalData);
+  assert.doesNotMatch(songs.document.body.innerHTML, />Genre</);
+  assert.match(songs.document.body.innerHTML, /<th[^>]*>.*Title.*<\/th><th[^>]*>.*Project.*<\/th><th[^>]*>.*Year.*<\/th><\/tr>/);
+});
+
+test("home page has no location or work shortcuts", async () => {
+  const home = await render("/index.html", originalData);
+  assert.doesNotMatch(home.document.body.innerHTML, /Cambridge, UK/);
+  assert.doesNotMatch(home.document.body.innerHTML, />View Work</);
+  assert.doesNotMatch(home.document.body.innerHTML, />Read CV</);
+  assert.match(home.document.body.innerHTML, /class="profile-last-name">Thiel<\/span>/);
+  assert.match(home.document.body.innerHTML, /class="profile-note"/);
 });

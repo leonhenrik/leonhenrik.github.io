@@ -48,25 +48,54 @@ body > center:first-of-type > table:first-child font[size="2"] {
 }
 
 body > center:first-of-type > table:first-child font[size="6"] {
-  font-size: 18px;
+  font-size: 20px;
 }
 
 body > center:first-of-type > table:first-child font[size="2"] {
   margin-top: 2px;
-  font-size: 11px;
+  font-size: 13px;
 }
 
-body > center:first-of-type > table:first-child td::after {
+.window-menu {
   position: absolute;
   top: 3px;
   right: 3px;
-  padding: 1px 4px;
+  z-index: 1;
+  font: bold 11px/12px Arial, Helvetica, sans-serif;
+}
+
+.window-menu summary {
+  display: block;
+  padding: 1px 5px;
   border: 1px solid;
   border-color: #fff #404040 #404040 #fff;
   background: var(--silver);
   color: #000;
-  content: "−  ▴";
-  font: bold 11px/12px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  list-style: none;
+}
+
+.window-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.surprise-button {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 110px;
+  padding: 5px;
+  border: 2px solid;
+  border-color: #fff #404040 #404040 #fff;
+  background: var(--silver);
+  color: #000;
+  font: 12px Arial, Helvetica, sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+tr[id^="song-"]:target {
+  background: #ffffcc;
 }
 
 body > center:first-of-type > font {
@@ -78,7 +107,7 @@ body > center:first-of-type > font {
   border: 1px solid;
   border-color: #fff #404040 #404040 #fff;
   background: var(--silver);
-  font: 13px Arial, Helvetica, sans-serif;
+  font: 14px Arial, Helvetica, sans-serif;
   text-align: left;
 }
 
@@ -144,6 +173,27 @@ img {
   max-width: 100%;
   height: auto;
   border: 0;
+}
+
+.profile-name {
+  position: relative;
+  display: inline-block;
+  margin-top: 65px;
+  vertical-align: top;
+}
+
+.profile-last-name {
+  white-space: nowrap;
+}
+
+.profile-note {
+  position: absolute;
+  top: -65px;
+  left: 100%;
+  width: 140px;
+  height: 105px;
+  object-fit: contain;
+  pointer-events: none;
 }
 
 .music-gallery {
@@ -219,7 +269,11 @@ body > center:last-of-type {
   border-color: #404040 #fff #fff #404040;
   background: var(--silver);
   color: #000;
-  font: 11px Arial, Helvetica, sans-serif;
+  font: 12px Arial, Helvetica, sans-serif;
+}
+
+body > center:last-of-type > font {
+  font-size: 12px;
 }
 
 body > center:last-of-type a {

@@ -98,7 +98,8 @@
     document.body.innerHTML =
       '<center>\n<table width="90%" border="0" cellspacing="0" cellpadding="0"><tr><td bgcolor="#000080" align="center">\n<br>\n' +
       '<font face="Arial, Helvetica, sans-serif" size="6" color="#FFFFFF"><b>' + escapeHtml(data.site.name) + '</b></font><br>\n' +
-      '<font face="Arial, Helvetica, sans-serif" size="2" color="#FFFF00">' + escapeHtml(data.site.tagline) + '</font>\n<br><br>\n</td></tr></table>\n<br>\n' +
+      '<font face="Arial, Helvetica, sans-serif" size="2" color="#FFFF00">' + escapeHtml(data.site.tagline) + '</font>\n' +
+      '<details class="window-menu"><summary aria-label="Open menu">▾</summary><button type="button" class="surprise-button">Surprise me!</button></details>\n<br><br>\n</td></tr></table>\n<br>\n' +
       '<font face="Courier New, Courier, monospace" size="2">[ ' + nav + ' ]</font>\n</center>\n<hr noshade>\n' +
       '<table width="100%" border="0" cellspacing="0" cellpadding="8"><tr><td>\n' +
       '<font face="Times New Roman, Times, serif" size="3">\n' + page.html +
@@ -107,6 +108,21 @@
       " " + escapeHtml(data.site.name) + ". " + escapeHtml(data.site.footer) +
       '<br>\n<a href="impressum.html">Impressum</a>\n</font>\n</center>';
     initGallery();
+    var destinations = data.blog.posts.map(function (post) {
+      return itemUrl(post, "blog-post.html");
+    }).concat(data.pages["songs.html"].html.map(function (line) {
+      var match = line.match(/^<tr id="(song-[a-z0-9-]+)"/);
+      return match ? "songs.html#" + match[1] : null;
+    }).filter(Boolean));
+    var surprise = document.querySelector(".surprise-button");
+    surprise.disabled = destinations.length === 0;
+    surprise.addEventListener("click", function () {
+      location.href = destinations[Math.floor(Math.random() * destinations.length)];
+    });
+    if (location.hash) {
+      var target = document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
   }
 
   function initGallery() {
